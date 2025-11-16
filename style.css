@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0a0f1f;
+  color: #d8e6ff;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 20px;
+  background: #0d1228;
+  box-shadow: 0 0 20px #00bfff55;
+}
+
+header h1 {
+  color: #00bfff;
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+/* TABS */
+.tabs {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.tab-btn {
+  background: #11172c;
+  color: #bcd7ff;
+  padding: 12px 20px;
+  border: 1px solid #00bfff;
+  border-radius: 8px;
+  margin: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.tab-btn:hover {
+  background: #00bfff33;
+}
+
+.tab-btn.active {
+  background: #00bfff;
+  color: #000;
+}
+
+/* PAGE CONTENT */
+.tab-page {
+  display: none;
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.tab-page.active {
+  display: block;
+}
+
+/* TOOL CARDS */
+.tool-card {
+  background: #11172c;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px 0;
+  box-shadow: 0 0 15px #00bfff44;
+}
+
+input {
+  width: 100%;
+  margin: 15px 0;
+}
+
+button {
+  padding: 12px 20px;
+  background: #00bfff;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #33ccff;
+}
+
+.output {
+  margin-top: 10px;
+  color: #bcd7ff;
+}
+
+/* DOWNLOAD LINK */
+a.download {
+  color: #00bfff;
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+  text-decoration: underline;
+}

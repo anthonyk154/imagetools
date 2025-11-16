@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File Converter Hub – Premium</title>
+  <meta name="description" content="Free image - audio tools.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+  <link rel="icon" type="image/x-icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <!-- PDF.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.12.313/pdf.min.js"></script>
+
+  <!-- jsPDF for JPG → PDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/1.5.3/jspdf.debug.js"></script>
+</head>
+
+<body>
+<header>
+  <h1>File Converter Hub</h1>
+  <a style="text-align: center; cursor: pointer; color: #fff;" href="https://anthonyswebsites.site/"><p style="text-decoration: underline #00bfff; cursor: pointer; text-align: center; color: #fff;">Anthonys Websites</p></a>
+</header>
+
+<div class="tabs">
+  <button class="tab-btn active" data-tab="pdf">PDF Tools</button>
+  <button class="tab-btn" data-tab="image">Image Tools</button>
+  <button class="tab-btn" data-tab="audio">Audio Tools</button>
+  <button class="tab-btn" data-tab="video">Video Tools</button>
+</div>
+
+<!-- PDF TOOLS -->
+<div class="tab-page active" id="pdf">
+  <h2>PDF Tools</h2>
+
+  <div class="tool-card">
+    <h3>PDF → JPG</h3>
+    <input type="file" id="pdfToJpgFile" accept="application/pdf">
+    <button onclick="convertPdfToJpg()">Convert</button>
+    <div id="pdfToJpgOutput" class="output"></div>
+  </div>
+
+  <div class="tool-card">
+    <h3>PDF → PNG</h3>
+    <input type="file" id="pdfToPngFile" accept="application/pdf">
+    <button onclick="convertPdfToPng()">Convert</button>
+    <div id="pdfToPngOutput" class="output"></div>
+  </div>
+</div>
+
+<!-- IMAGE TOOLS -->
+<div class="tab-page" id="image">
+  <h2>Image Tools</h2>
+
+  <div class="tool-card">
+    <h3>JPG → PDF</h3>
+    <input type="file" id="jpgToPdfFile" accept="image/*">
+    <button onclick="convertJpgToPdf()">Convert</button>
+    <div id="jpgToPdfOutput" class="output"></div>
+  </div>
+
+  <div class="tool-card">
+    <h3>PNG → JPG</h3>
+    <input type="file" id="pngToJpgFile" accept="image/png">
+    <button onclick="convertPngToJpg()">Convert</button>
+    <div id="pngToJpgOutput" class="output"></div>
+  </div>
+
+  <div class="tool-card">
+    <h3>JPG → PNG</h3>
+    <input type="file" id="jpgToPngFile" accept="image/jpeg">
+    <button onclick="convertJpgToPng()">Convert</button>
+    <div id="jpgToPngOutput" class="output"></div>
+  </div>
+</div>
+
+<!-- AUDIO TOOLS -->
+<div class="tab-page" id="audio">
+  <h2>Audio Tools</h2>
+
+  <div class="tool-card">
+    <h3>MP3 → WAV</h3>
+    <input type="file" id="mp3ToWavFile" accept="audio/*">
+    <button onclick="audioConvert('mp3ToWavFile', 'mp3-to-wav')">Convert</button>
+    <div id="mp3ToWavOutput" class="output"></div>
+  </div>
+
+  <div class="tool-card">
+    <h3>WAV → MP3</h3>
+    <input type="file" id="wavToMp3File" accept="audio/*">
+    <button onclick="audioConvert('wavToMp3File', 'wav-to-mp3')">Convert</button>
+    <div id="wavToMp3Output" class="output"></div>
+  </div>
+</div>
+
+<!-- VIDEO TOOLS -->
+<div class="tab-page" id="video">
+  <h2>Video Tools</h2>
+
+  <div class="tool-card">
+    <h3>MP4 → MP3</h3>
+    <input type="file" id="mp4ToMp3File" accept="video/*">
+    <button onclick="videoConvert('mp4ToMp3File', 'mp4-to-mp3')">Convert</button>
+    <div id="mp4ToMp3Output" class="output"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
